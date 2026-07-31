@@ -1,0 +1,6 @@
+{
+  "name": "CrashX AI",
+  "description": "الصفحة الهبوط الرسمية لتطبيق CrashX AI - التنبؤ والتحليل الذكي، روابط التحميل المباشر وقنوات التيليجرام واليوتيوب الرسمية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
